@@ -125,7 +125,39 @@ h2 { font-family: var(--font-head); font-size: 30px; letter-spacing: -0.02em; }
 .contact-links a:hover { color: #7FD1A4; }
 .copyright { padding-block: 24px 32px; border-top: 1px solid #33373F; font-size: 13px; color: #9CA1AA; }
 
+/* Utilitários */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sub { margin-top: 8px; color: var(--text); }
+
+/* Formas de contratação (hero) */
+.pills { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.pills li {
+  font-family: var(--font-mono); font-size: 13px; padding: 6px 14px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink);
+}
+
+/* Resultados */
+.stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; }
+.stats strong { display: block; font-family: var(--font-head); font-size: 44px; line-height: 1; letter-spacing: -0.03em; color: var(--accent); }
+.stats span { display: block; margin-top: 10px; font-size: 15px; color: var(--text); }
+
+/* Serviços */
+.services { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.service { background: var(--surface); padding: 28px; }
+.service h3 { font-family: var(--font-head); font-size: 20px; }
+.service p { margin-top: 8px; font-size: 16px; color: var(--text); }
+.models { margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.model { border-top: 2px solid var(--ink); padding-top: 16px; }
+.model-name { font-family: var(--font-mono); font-size: 14px; font-weight: 500; color: var(--accent); text-transform: uppercase; }
+.model p { margin-top: 8px; font-size: 16px; color: var(--text); }
+.cta-row { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* Experiência — detalhes */
+.timeline .meta { margin-top: 4px; font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+.bullets { margin: 12px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; }
+
 @media (max-width: 600px) {
+  .stats strong { font-size: 36px; }
   .container { padding-inline: 20px; }
   .hero { padding-block: 48px 64px; gap: 40px; }
   .band > .container { padding-block: 56px; }
